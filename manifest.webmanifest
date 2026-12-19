@@ -1,0 +1,26 @@
+{
+  "name": "Urban — Resident Manager Software",
+  "short_name": "Urban",
+  "description": "Aplicación integral para conjuntos residenciales, torres, propietarios e inquilinos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F1F5FA",
+  "theme_color": "#0E2747",
+  "orientation": "portrait-primary",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./urban-logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./urban-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
